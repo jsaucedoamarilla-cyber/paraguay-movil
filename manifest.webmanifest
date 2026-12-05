@@ -1,0 +1,10 @@
+{
+  "name": "Paraguay Móvil",
+  "short_name": "PY Móvil",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f2f5f3",
+  "theme_color": "#102522",
+  "lang": "es",
+  "description": "Prototipo de plataforma de viajes en Paraguay"
+}
